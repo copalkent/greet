@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Birthday Duo</title>
+</head>
+<body>
+    <!-- Confetti + balloons go here -->
+    <div id="confetti-container"></div>
+
+    <!-- LOCK / LOGIN PART -->
+    <div id="lock-screen" class="login-section">
+        <h1>Lagay mo muna date when tayo nag<br> meet sa valo</h1>
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmttNmVrMHVrdHNpdnBiZmFxZ3RsMWYzenl2bXQ1c3N2MXh2aGRqcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/R0MGaL4cXJkKFuv4ZT/giphy.gif" alt="">
+        <input id="date-input" type="text" placeholder="dito po">
+        <button id="enter-btn">ENTER</button>
+        <p id="error-msg"></p>
+    </div>
+
+    <!-- CARD + CAROUSEL AFTER SUCCESS -->
+    <div class="card-wrapper hidden" id="card-wrapper">
+        <!-- Left arrow OUTSIDE the card -->
+        <button id="prev-btn" class="nav-btn side-btn left-btn">←</button>
+
+        <!-- The main card (content filled via JS) -->
+        <div id="card-section" class="card">
+            <h2 id="card-title"></h2>
+            <img
+              id="card-image"
+              src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmw0YmF1djQyN2xkbTdkMWtna3p4MWw4cHRtNjh2eXd5aXNib2t3cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3UkqVq3F50bVCi9URl/giphy.gif"
+              alt=""
+            >
+            <p id="card-text"></p>
+            <span id="slide-indicator">1 / 5</span>
+        </div>
+
+        <!-- Right arrow OUTSIDE the card -->
+        <button id="next-btn" class="nav-btn side-btn right-btn">→</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
