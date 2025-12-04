@@ -142,7 +142,7 @@ function unlockIfCorrect() {
       { once: true }
     );
   } else {
-    errorMsg.textContent = "Mali yun, duo. Try ulit 🫶";
+    errorMsg.textContent = "MALII ULITTT HAHAHAA";
   }
 }
 
@@ -349,3 +349,4 @@ function createBalloons(count) {
     confettiContainer.appendChild(balloon);
   }
 }
+
